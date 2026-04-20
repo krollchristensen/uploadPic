@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="da" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Opret produkt</title>
+</head>
+<body>
+<h1>Opret produkt</h1>
+
+<form method="post" enctype="multipart/form-data" th:action="@{/products/create}">
+    <div>
+        <label for="name">Navn</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+
+    <div>
+        <label for="image">Billede</label>
+        <input type="file" id="image" name="image" required>
+    </div>
+
+    <button type="submit">Gem</button>
+</form>
+</body>
+</html>
